@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Insidescope DFW | Verified Physician Shadowing for Pre-Med Students</title>
+  <meta name="description" content="Insidescope DFW is a free, application-based nonprofit connecting underrepresented pre-med students with verified physician shadowing opportunities across Dallas–Fort Worth." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a33;
+      --text:#eef2ff;
+      --muted:#c7d2fe;
+      --brand:#60a5fa;
+      --brand2:#34d399;
+      --ring: rgba(96,165,250,.45);
+      --border: rgba(199,210,254,.18);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background: radial-gradient(1200px 800px at 20% 10%, rgba(96,165,250,.18), transparent 55%),
+                  radial-gradient(900px 700px at 80% 30%, rgba(52,211,153,.14), transparent 55%),
+                  var(--bg);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    header{padding:18px 0}
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+    .logo{
+      width:40px; height:40px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(96,165,250,.95), rgba(52,211,153,.9));
+      box-shadow: 0 12px 28px rgba(0,0,0,.25);
+    }
+    .brand span{font-weight:700; letter-spacing:.2px}
+    .hero{
+      margin-top:10px;
+      padding:28px;
+      border:1px solid var(--border);
+      border-radius:20px;
+      background: rgba(15,26,51,.75);
+      backdrop-filter: blur(8px);
+    }
+    h1{margin:0 0 10px; font-size:clamp(28px, 4vw, 42px); letter-spacing:-.5px}
+    .sub{margin:0 0 18px; color:var(--muted); font-size:clamp(15px, 2.1vw, 18px)}
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:6px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 14px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      text-decoration:none;
+      font-weight:600;
+      background: rgba(255,255,255,.04);
+    }
+    .btn:focus{outline:3px solid var(--ring); outline-offset:2px}
+    .btn.primary{
+      border-color: rgba(96,165,250,.55);
+      background: linear-gradient(135deg, rgba(96,165,250,.95), rgba(59,130,246,.9));
+      color:#061126;
+    }
+    .btn.secondary{
+      border-color: rgba(199,210,254,.24);
+      background: rgba(255,255,255,.06);
+    }
+    .btn.partner{
+      border-color: rgba(52,211,153,.55);
+      background: linear-gradient(135deg, rgba(52,211,153,.92), rgba(16,185,129,.85));
+      color:#04120d;
+    }
+    main{padding:26px 0 10px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+      margin-top:14px;
+    }
+    @media (min-width: 860px){
+      .grid{grid-template-columns: 1fr 1fr}
+      .span-2{grid-column: 1 / -1}
+    }
+    section{
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:18px;
+      background: rgba(15,26,51,.55);
+    }
+    h2{margin:0 0 10px; font-size:18px; letter-spacing:-.2px}
+    p{margin:0 0 10px; color: var(--muted)}
+    ul{margin:0; padding-left:18px; color: var(--muted)}
+    li{margin:7px 0}
+    .tag{
+      display:inline-block;
+      margin-top:10px;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      border:1px solid var(--border);
+      color: var(--text);
+      background: rgba(255,255,255,.04);
+    }
+    footer{
+      padding:18px 0 30px;
+      color: rgba(199,210,254,.85);
+      font-size:13px;
+    }
+    .footer-card{
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:14px;
+      background: rgba(15,26,51,.45);
+    }
+    .meta{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .meta code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size:12px;
+      color: rgba(238,242,255,.92);
+      background: rgba(255,255,255,.06);
+      padding:6px 8px;
+      border-radius:10px;
+      border:1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <a class="brand" href="#" aria-label="Insidescope DFW home">
+      <div class="logo" aria-hidden="true"></div>
+      <span>Insidescope DFW</span>
+    </a>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <h1>Verified physician shadowing for DFW pre-meds</h1>
+      <p class="sub">
+        Insidescope DFW is a free, application-based nonprofit platform connecting underrepresented pre-med students to verified physician shadowing opportunities across Dallas–Fort Worth.
+      </p>
+      <nav class="cta-row" aria-label="Primary actions">
+        <a class="btn primary" href="#apply">Apply for Membership</a>
+        <a class="btn secondary" href="#platform">Visit the Platform</a>
+        <a class="btn partner" href="#physicians">Partner as a Physician</a>
+      </nav>
+      <span class="tag">DFW-focused • Mission-first • Verified opportunities</span>
+    </div>
+
+    <div class="grid" role="list">
+      <section id="what" role="listitem">
+        <h2>What it is</h2>
+        <p>
+          Insidescope DFW is a nonprofit, application-based platform that matches pre-med students with verified physician shadowing in the Dallas–Fort Worth area.
+        </p>
+        <p>
+          “Verified” means opportunities come from confirmed physician partners—helping reduce uncertainty and wasted outreach.
+        </p>
+      </section>
+
+      <section id="why" role="listitem">
+        <h2>Why it exists</h2>
+        <p>
+          Shadowing access is often uneven—especially for students who are first-gen, low-income, or otherwise underrepresented in medicine.
+        </p>
+        <p>
+          Our goal is to make shadowing more transparent, safer, and more reachable so students can explore medicine with real-world exposure and mentorship.
+        </p>
+      </section>
+
+      <section id="features" class="span-2" role="listitem">
+        <h2>Features</h2>
+        <ul>
+          <li><strong>Verified physician partners</strong> with confirmed opportunities (not unvetted listings).</li>
+          <li><strong>Application-based membership</strong> to keep opportunities aligned with mission and community values.</li>
+          <li><strong>DFW-focused matching</strong> built for local logistics, schedules, and networks.</li>
+          <li><strong>Clear expectations</strong> with basic guidance on professionalism and shadowing etiquette.</li>
+          <li><strong>Mission-first community</strong> prioritizing students historically excluded from informal medical networks.</li>
+        </ul>
+      </section>
+
+      <section id="students" role="listitem">
+        <h2>Who it’s for (Students)</h2>
+        <p>
+          Pre-med students in the Dallas–Fort Worth area—especially first-gen, low-income, and underrepresented students committed to exploring a medical career.
+        </p>
+        <div class="cta-row" aria-label="Student actions">
+          <a class="btn primary" id="apply" href="#apply">Apply for Membership</a>
+          <a class="btn secondary" id="platform" href="#platform">Visit the Platform</a>
+        </div>
+      </section>
+
+      <section id="physicians" role="listitem">
+        <h2>Who it’s for (Physicians)</h2>
+        <p>
+          Physicians in DFW who want to expand access, support the next generation, and offer structured shadowing opportunities.
+        </p>
+        <div class="cta-row" aria-label="Physician actions">
+          <a class="btn partner" href="#physicians">Partner as a Physician</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container">
+    <div class="footer-card">
+      <strong>Accessibility note:</strong>
+      Use high-contrast colors, clear button labels, descriptive link text, visible focus states for keyboard users, and a logical heading order.
+      <div class="meta" aria-label="SEO meta preview">
+        <code>Meta title: Insidescope DFW | Verified Physician Shadowing for Pre-Med Students</code>
+        <code>Meta description: Free, application-based nonprofit connecting underrepresented pre-med students with verified physician shadowing across DFW.</code>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
